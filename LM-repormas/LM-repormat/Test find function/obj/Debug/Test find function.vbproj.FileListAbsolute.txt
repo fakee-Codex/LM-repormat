@@ -1,0 +1,15 @@
+D:\LM-repormas\LM-repormat\Test find function\bin\Debug\Test find function.exe.config
+D:\LM-repormas\LM-repormat\Test find function\bin\Debug\Test find function.exe
+D:\LM-repormas\LM-repormat\Test find function\bin\Debug\Test find function.pdb
+D:\LM-repormas\LM-repormat\Test find function\bin\Debug\Test find function.xml
+D:\LM-repormas\LM-repormat\Test find function\obj\Debug\Test find function.vbproj.AssemblyReference.cache
+D:\LM-repormas\LM-repormat\Test find function\obj\Debug\Test_find_function.Form1.resources
+D:\LM-repormas\LM-repormat\Test find function\obj\Debug\Test_find_function.Resources.resources
+D:\LM-repormas\LM-repormat\Test find function\obj\Debug\Test find function.vbproj.GenerateResource.cache
+D:\LM-repormas\LM-repormat\Test find function\obj\Debug\Test find function.vbproj.CoreCompileInputs.cache
+D:\LM-repormas\LM-repormat\Test find function\obj\Debug\Test find function.exe
+D:\LM-repormas\LM-repormat\Test find function\obj\Debug\Test find function.xml
+D:\LM-repormas\LM-repormat\Test find function\obj\Debug\Test find function.pdb
+D:\LM-repormas\LM-repormat\Test find function\obj\Debug\Test_find_function.Form2.resources
+D:\LM-repormas\LM-repormat\Test find function\bin\Debug\Guna.UI2.dll
+D:\LM-repormas\LM-repormat\Test find function\obj\Debug\Test find function.vbproj.CopyComplete

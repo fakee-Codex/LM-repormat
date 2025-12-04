@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="practice_DB" Class="DataClasses1DataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=localhost;Initial Catalog=practice_DB;Integrated Security=True;TrustServerCertificate=True" SettingsObjectName="Test_find_function.My.MySettings" SettingsPropertyName="practice_DBConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.MD_province" Member="MD_provinces">
+    <Type Name="MD_province">
+      <Column Name="ProvinceID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="ProName" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="ProStatus" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="DateAdded" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="DateUpdated" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+    </Type>
+  </Table>
+</Database>
